@@ -1,0 +1,33 @@
+name: Actualizar y Limpiar Listas MikroTik
+
+on:
+  schedule:
+    - cron: '0 3 * * *' # Se ejecuta todos los días a las 03:00 AM UTC
+  workflow_dispatch: # Te permite ejecutarlo manualmente con un botón
+
+jobs:
+  update-and-clean:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Descargar el repositorio
+        uses: actions/checkout@v4
+
+      - name: Limpiar duplicados de las listas
+        run: |
+          cd Mikrotik
+          # Recorre todos los archivos .rsc
+          for file in *.rsc; do
+            echo "Procesando $file..."
+            # Descarga el archivo original y elimina líneas duplicadas en un solo paso
+            wget -qO - "https://raw.githubusercontent.com/HybridNetworks/BlackListBox/main/Mikrotik/$file" | awk '!seen[$0]++' > tmp_file
+            mv tmp_file "$file"
+          done
+
+      - name: Guardar los cambios (Commit)
+        run: |
+          git config --global user.name "github-actions[bot]"
+          git config --global user.email "github-actions[bot]@users.noreply.github.com"
+          git add Mikrotik/*.rsc
+          # Solo guarda si detecta que hubo alguna actualización en las IPs
+          git commit -m "Actualización y limpieza automática de listas" || echo "No hay cambios nuevos hoy"
+          git push

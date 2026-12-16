@@ -4,25 +4,19 @@
 # Maintainer      : Pushing Inertia
 # Maintainer URL  : http://pushinginertia.com/
 # Category        : reputation, bots, spiders, scrapers
-#
-# Last Update     : 2026-08-26 01:36:41
+# Last Update     : 2026-12-15 19:02:56
 # Blacklist       : PUSHING-INERTIA
-#
 # ABOUT CONTACT:
 # HybridNetworks Ltd.
 # info@hybridnetworks.com.ar
 # https://hybridnetworks.com.ar
-#
 # Use this script only on the configured and supported device.
 # PLEASE do not change, edit or modify any part of this script.
 # PLEASE do not use on devices other than technical support.
 # PLEASE do not remove this notice or your copyright.
-#
 # If you are a developer or consultant and want to incorporate
 # this script into your own products. PLEASE contact us to receive
 # permits under terms and conditions.
-#
-# ============================================================
 
 /ip firewall address-list
 add list=HN-BLACKLIST-PUSHING-INERTIA comment=PUSHING-INERTIA address=3.0.0.0/9
@@ -229,8 +223,6 @@ add list=HN-BLACKLIST-PUSHING-INERTIA comment=PUSHING-INERTIA address=45.141.176
 add list=HN-BLACKLIST-PUSHING-INERTIA comment=PUSHING-INERTIA address=45.152.200.0/22
 add list=HN-BLACKLIST-PUSHING-INERTIA comment=PUSHING-INERTIA address=46.165.192.0/18
 add list=HN-BLACKLIST-PUSHING-INERTIA comment=PUSHING-INERTIA address=62.212.64.0/19
-add list=HN-BLACKLIST-PUSHING-INERTIA comment=PUSHING-INERTIA address=64.190.114.0/23
-add list=HN-BLACKLIST-PUSHING-INERTIA comment=PUSHING-INERTIA address=64.190.116.0/23
 add list=HN-BLACKLIST-PUSHING-INERTIA comment=PUSHING-INERTIA address=78.159.96.0/19
 add list=HN-BLACKLIST-PUSHING-INERTIA comment=PUSHING-INERTIA address=83.149.64.0/18
 add list=HN-BLACKLIST-PUSHING-INERTIA comment=PUSHING-INERTIA address=85.17.0.0/16
@@ -638,7 +630,6 @@ add list=HN-BLACKLIST-PUSHING-INERTIA comment=PUSHING-INERTIA address=65.39.64.0
 add list=HN-BLACKLIST-PUSHING-INERTIA comment=PUSHING-INERTIA address=204.68.96.0/19
 add list=HN-BLACKLIST-PUSHING-INERTIA comment=PUSHING-INERTIA address=31.184.238.0/24
 add list=HN-BLACKLIST-PUSHING-INERTIA comment=PUSHING-INERTIA address=46.161.41.0/24
-add list=HN-BLACKLIST-PUSHING-INERTIA comment=PUSHING-INERTIA address=188.143.232.0/23
 add list=HN-BLACKLIST-PUSHING-INERTIA comment=PUSHING-INERTIA address=188.143.234.0/23
 add list=HN-BLACKLIST-PUSHING-INERTIA comment=PUSHING-INERTIA address=69.84.192.0/20
 add list=HN-BLACKLIST-PUSHING-INERTIA comment=PUSHING-INERTIA address=204.101.51.0/24
@@ -765,7 +756,6 @@ add list=HN-BLACKLIST-PUSHING-INERTIA comment=PUSHING-INERTIA address=192.198.80
 add list=HN-BLACKLIST-PUSHING-INERTIA comment=PUSHING-INERTIA address=192.254.64.0/20
 add list=HN-BLACKLIST-PUSHING-INERTIA comment=PUSHING-INERTIA address=199.101.184.0/22
 add list=HN-BLACKLIST-PUSHING-INERTIA comment=PUSHING-INERTIA address=199.191.56.0/22
-add list=HN-BLACKLIST-PUSHING-INERTIA comment=PUSHING-INERTIA address=199.241.184.0/21
 add list=HN-BLACKLIST-PUSHING-INERTIA comment=PUSHING-INERTIA address=199.255.156.0/22
 add list=HN-BLACKLIST-PUSHING-INERTIA comment=PUSHING-INERTIA address=185.212.200.0/22
 add list=HN-BLACKLIST-PUSHING-INERTIA comment=PUSHING-INERTIA address=66.63.160.0/19
@@ -892,7 +882,6 @@ add list=HN-BLACKLIST-PUSHING-INERTIA comment=PUSHING-INERTIA address=104.194.24
 add list=HN-BLACKLIST-PUSHING-INERTIA comment=PUSHING-INERTIA address=192.126.128.0/17
 add list=HN-BLACKLIST-PUSHING-INERTIA comment=PUSHING-INERTIA address=192.126.193.0/24
 add list=HN-BLACKLIST-PUSHING-INERTIA comment=PUSHING-INERTIA address=192.126.196.0/22
-add list=HN-BLACKLIST-PUSHING-INERTIA comment=PUSHING-INERTIA address=216.145.0.0/19
 add list=HN-BLACKLIST-PUSHING-INERTIA comment=PUSHING-INERTIA address=69.58.176.0/20
 add list=HN-BLACKLIST-PUSHING-INERTIA comment=PUSHING-INERTIA address=198.154.96.0/19
 add list=HN-BLACKLIST-PUSHING-INERTIA comment=PUSHING-INERTIA address=104.194.224.0/19

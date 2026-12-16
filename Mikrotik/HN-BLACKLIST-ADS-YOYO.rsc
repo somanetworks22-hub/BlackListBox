@@ -4,25 +4,19 @@
 # Maintainer      : Yoyo Internet Services
 # Maintainer URL  : https://yoyo.org/
 # Category        : adservers
-#
-# Last Update     : 2026-08-26 01:36:27
+# Last Update     : 2026-12-15 19:00:38
 # Blacklist       : PGL-YOYO-ADS
-#
 # ABOUT CONTACT:
 # HybridNetworks Ltd.
 # info@hybridnetworks.com.ar
 # https://hybridnetworks.com.ar
-#
 # Use this script only on the configured and supported device.
 # PLEASE do not change, edit or modify any part of this script.
 # PLEASE do not use on devices other than technical support.
 # PLEASE do not remove this notice or your copyright.
-#
 # If you are a developer or consultant and want to incorporate
 # this script into your own products. PLEASE contact us to receive
 # permits under terms and conditions.
-#
-# ============================================================
 
 /ip firewall address-list
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=103.245.223.131
@@ -74,7 +68,6 @@ add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=107.21.92.233
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=107.21.95.174
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=107.21.95.48
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=107.22.161.177
-add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=107.22.161.53
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=107.22.174.69
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=107.22.182.17
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=107.22.193.46
@@ -87,7 +80,6 @@ add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=107.22.240.237
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=107.22.246.83
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=107.22.250.156
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=107.22.251.105
-add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=107.22.252.153
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=107.22.253.9
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=107.23.168.79
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=107.23.18.192
@@ -379,7 +371,6 @@ add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=130.117.88.7
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=130.117.88.8
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=130.117.88.9
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=130.94.18.222
-add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=130.94.183.145
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=130.94.21.10
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=130.94.70.82
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=130.94.74.189
@@ -840,7 +831,6 @@ add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=173.231.140.218
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=173.231.140.219
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=173.236.110.98
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=173.236.165.119
-add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=173.236.188.251
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=173.236.31.170
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=173.240.1.37
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=173.240.1.38
@@ -1065,7 +1055,6 @@ add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=184.106.218.181
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=184.106.40.102
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=184.107.176.141
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=184.107.179.18
-add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=184.154.27.234
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=184.154.42.132
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=184.154.83.2
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=184.164.68.45
@@ -1100,7 +1089,6 @@ add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=184.72.222.69
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=184.72.223.181
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=184.72.225.218
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=184.72.230.138
-add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=184.72.238.78
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=184.72.243.126
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=184.72.251.95
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=184.72.252.42
@@ -1127,7 +1115,6 @@ add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=184.73.219.21
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=184.73.220.206
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=184.73.222.134
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=184.73.226.176
-add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=184.73.227.129
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=184.73.227.206
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=184.73.228.195
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=184.73.229.70
@@ -1168,7 +1155,6 @@ add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=188.65.61.50
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=188.93.15.70
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=188.93.8.30
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=188.95.224.186
-add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=188.95.49.42
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=190.210.100.72
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=190.210.100.86
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=190.93.240.10
@@ -1630,7 +1616,6 @@ add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=195.71.93.131
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=195.77.175.83
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=195.77.175.85
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=195.77.179.23
-add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=195.78.108.3
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=195.78.229.201
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=195.78.94.139
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=195.81.202.101
@@ -1705,7 +1690,6 @@ add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=198.77.36.41
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=198.78.210.126
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=198.78.212.126
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=198.78.219.126
-add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=198.80.189.106
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=198.87.214.21
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=198.98.113.3
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=198.98.113.65
@@ -2223,12 +2207,10 @@ add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=207.58.130.153
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=207.58.150.206
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=207.58.150.207
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=207.58.150.210
-add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=207.58.150.216
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=207.65.74.1
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=207.65.74.65
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=207.66.130.100
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=207.66.130.101
-add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=207.67.0.2
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=207.68.165.40
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=207.68.178.119
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=207.68.178.12
@@ -2259,8 +2241,6 @@ add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=208.109.78.86
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=208.110.213.154
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=208.110.213.157
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=208.113.133.168
-add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=208.113.180.250
-add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=208.113.199.30
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=208.122.50.176
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=208.149.147.204
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=208.156.32.230
@@ -2381,36 +2361,27 @@ add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=208.70.72.204
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=208.70.73.143
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=208.70.79.137
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=208.71.104.181
-add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=208.71.120.75
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=208.71.121.24
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=208.71.121.27
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=208.71.121.3
-add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=208.71.121.30
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=208.71.121.6
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=208.71.121.61
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=208.71.122.13
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=208.71.122.24
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=208.71.122.3
-add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=208.71.122.30
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=208.71.122.61
-add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=208.71.122.75
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=208.71.122.77
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=208.71.123.101
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=208.71.123.111
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=208.71.123.66
-add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=208.71.123.72
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=208.71.123.81
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=208.71.123.86
-add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=208.71.123.95
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=208.71.124.21
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=208.71.124.26
-add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=208.71.124.75
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=208.71.125.101
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=208.71.125.66
-add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=208.71.125.72
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=208.71.125.81
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=208.71.125.86
-add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=208.71.125.95
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=208.72.192.133
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=208.72.2.178
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=208.72.2.179
@@ -2474,11 +2445,9 @@ add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=208.78.94.101
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=208.78.94.73
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=208.78.94.96
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=208.79.78.230
-add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=208.80.4.106
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=208.81.201.12
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=208.81.201.14
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=208.81.233.74
-add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=208.81.233.75
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=208.81.233.77
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=208.81.234.108
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=208.81.234.117
@@ -2573,7 +2542,6 @@ add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=209.143.236.21
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=209.143.236.22
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=209.143.243.200
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=209.144.102.30
-add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=209.15.13.155
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=209.15.209.201
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=209.15.247.16
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=209.164.14.52
@@ -3841,7 +3809,6 @@ add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=216.180.236.62
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=216.187.103.168
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=216.187.103.169
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=216.187.103.170
-add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=216.187.79.35
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=216.187.97.26
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=216.189.0.240
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=216.194.70.2
@@ -3866,7 +3833,6 @@ add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=216.218.211.57
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=216.218.223.227
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=216.22.45.38
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=216.22.45.39
-add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=216.22.45.40
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=216.22.45.47
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=216.22.45.48
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=216.220.63.250
@@ -3945,14 +3911,12 @@ add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=216.250.48.198
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=216.250.52.65
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=216.250.59.111
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=216.250.61.65
-add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=216.251.126.246
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=216.27.89.28
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=216.27.9.98
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=216.27.93.100
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=216.27.93.64
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=216.27.93.7
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=216.27.93.8
-add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=216.27.94.40
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=216.34.131.135
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=216.34.131.156
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=216.34.131.173
@@ -4023,7 +3987,6 @@ add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=216.52.17.111
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=216.52.17.120
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=216.52.17.122
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=216.52.17.96
-add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=216.52.221.248
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=216.52.244.254
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=216.52.245.20
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=216.52.245.7
@@ -4549,7 +4512,6 @@ add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=38.108.74.238
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=38.114.159.35
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=38.114.159.36
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=38.114.159.37
-add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=38.114.16.250
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=38.117.74.204
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=38.117.74.205
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=38.117.90.29
@@ -4557,7 +4519,6 @@ add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=38.118.144.180
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=38.118.147.41
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=38.118.195.117
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=38.118.199.152
-add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=38.118.69.130
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=38.118.85.23
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=38.119.130.60
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=38.126.9.134
@@ -4595,21 +4556,6 @@ add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=4.26.236.253
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=4.26.237.126
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=4.26.242.125
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=4.26.244.125
-add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=4.71.22.102
-add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=4.71.22.103
-add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=4.71.22.104
-add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=4.71.22.105
-add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=4.71.22.106
-add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=4.71.22.107
-add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=4.71.22.108
-add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=4.71.22.109
-add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=4.71.22.110
-add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=4.71.22.111
-add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=4.71.22.112
-add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=4.71.22.113
-add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=4.71.22.114
-add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=4.71.22.115
-add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=4.71.22.116
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=4.78.20.11
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=4.78.243.21
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=4.78.243.22
@@ -4705,7 +4651,6 @@ add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=50.135.6.184
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=50.16.125.86
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=50.16.187.45
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=50.16.196.189
-add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=50.16.197.64
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=50.16.203.102
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=50.16.210.6
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=50.16.211.251
@@ -4792,7 +4737,6 @@ add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=50.63.202.38
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=50.63.202.39
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=50.63.202.4
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=50.63.202.40
-add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=50.63.202.51
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=50.63.202.72
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=50.63.202.80
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=50.63.202.82
@@ -4822,7 +4766,6 @@ add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=54.225.169.193
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=54.225.200.71
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=54.225.204.38
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=54.225.209.204
-add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=54.225.239.173
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=54.225.243.191
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=54.228.211.193
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=54.228.211.198
@@ -5373,15 +5316,12 @@ add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=63.240.86.143
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=63.240.86.20
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=63.241.10.45
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=63.241.205.207
-add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=63.241.243.28
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=63.241.7.24
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=63.243.188.108
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=63.249.223.127
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=63.251.133.40
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=63.251.163.109
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=63.251.163.112
-add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=63.251.171.80
-add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=63.251.171.81
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=63.251.183.201
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=63.251.183.212
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=63.251.211.131
@@ -5519,7 +5459,6 @@ add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=64.151.102.68
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=64.151.119.129
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=64.151.74.209
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=64.152.128.198
-add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=64.152.35.231
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=64.152.59.132
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=64.152.59.162
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=64.152.59.163
@@ -5644,7 +5583,6 @@ add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=64.246.46.107
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=64.251.19.50
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=64.255.164.20
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=64.255.172.197
-add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=64.255.172.50
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=64.27.100.199
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=64.27.100.214
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=64.27.17.227
@@ -5685,7 +5623,6 @@ add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=64.37.114.86
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=64.37.199.107
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=64.38.20.21
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=64.38.202.49
-add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=64.38.232.180
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=64.38.29.126
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=64.38.31.201
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=64.38.31.203
@@ -6022,7 +5959,6 @@ add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=66.103.147.146
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=66.103.154.100
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=66.11.114.254
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=66.11.12.154
-add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=66.11.225.247
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=66.111.40.193
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=66.113.130.167
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=66.113.130.222
@@ -6066,7 +6002,6 @@ add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=66.118.145.47
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=66.118.157.192
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=66.118.182.112
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=66.118.182.73
-add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=66.119.14.145
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=66.119.14.240
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=66.119.140.211
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=66.119.142.95
@@ -6090,8 +6025,6 @@ add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=66.150.14.49
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=66.150.14.58
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=66.150.14.60
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=66.150.14.61
-add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=66.150.161.140
-add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=66.150.161.141
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=66.150.161.44
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=66.150.192.202
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=66.151.148.193
@@ -6163,7 +6096,6 @@ add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=66.218.65.230
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=66.218.65.231
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=66.220.2.20
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=66.220.2.7
-add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=66.223.110.65
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=66.226.8.150
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=66.227.96.173
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=66.228.45.75
@@ -6175,8 +6107,6 @@ add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=66.230.158.246
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=66.230.158.38
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=66.230.168.14
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=66.230.169.2
-add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=66.230.173.244
-add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=66.230.173.254
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=66.230.192.41
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=66.230.226.27
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=66.230.239.174
@@ -6254,7 +6184,6 @@ add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=66.249.93.104
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=66.249.93.127
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=66.249.93.147
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=66.249.93.99
-add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=66.250.64.24
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=66.252.159.51
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=66.252.159.52
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=66.252.2.27
@@ -6655,8 +6584,6 @@ add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=69.25.178.136
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=69.25.190.10
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=69.25.190.30
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=69.25.190.36
-add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=69.25.27.170
-add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=69.25.27.173
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=69.25.47.166
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=69.25.47.62
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=69.28.181.47
@@ -7080,12 +7007,10 @@ add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=72.52.253.146
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=72.52.4.244
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=72.52.4.245
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=72.52.4.90
-add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=72.52.7.87
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=72.8.141.90
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=72.8.167.249
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=72.9.145.149
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=74.114.28.100
-add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=74.114.88.120
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=74.115.0.34
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=74.115.0.35
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=74.115.0.51
@@ -7286,11 +7211,6 @@ add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=74.208.114.73
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=74.208.125.247
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=74.208.13.137
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=74.208.15.2
-add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=74.208.170.185
-add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=74.208.185.83
-add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=74.208.213.135
-add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=74.208.45.212
-add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=74.208.7.95
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=74.208.9.95
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=74.213.176.3
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=74.217.185.35
@@ -7505,16 +7425,7 @@ add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=78.129.244.79
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=78.136.25.240
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=78.137.164.92
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=78.140.132.26
-add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=78.140.138.132
-add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=78.140.138.133
-add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=78.140.138.147
-add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=78.140.142.173
-add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=78.140.142.174
-add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=78.140.142.178
-add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=78.140.142.183
-add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=78.140.142.186
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=78.140.143.6
-add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=78.140.146.169
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=78.140.160.7
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=78.143.58.70
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=78.143.58.73
@@ -7764,7 +7675,6 @@ add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=80.89.125.30
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=80.91.35.136
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=80.91.35.196
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=80.92.75.20
-add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=80.93.58.59
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=80.94.69.40
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=80.94.76.4
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=80.95.101.195
@@ -8187,7 +8097,6 @@ add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=88.208.23.102
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=88.208.23.103
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=88.208.23.7
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=88.208.244.67
-add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=88.208.32.80
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=88.212.196.100
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=88.212.196.101
 add list=HN-BLACKLIST-ADS-YOYO comment=PGL-YOYO-ADS address=88.212.196.102

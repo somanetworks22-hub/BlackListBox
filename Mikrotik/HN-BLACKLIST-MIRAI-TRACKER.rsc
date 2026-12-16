@@ -4,25 +4,19 @@
 # Maintainer      : Mirai Tracker by zbetcheckin
 # Maintainer URL  : https://twitter.com/zbetcheckin
 # Category        : botnet
-#
 # Last Update     : 2025-10-26 01:53:54
 # Blacklist       : MIRAI-TRACKER
-#
 # ABOUT CONTACT:
 # HybridNetworks Ltd.
 # info@hybridnetworks.com.ar
 # https://hybridnetworks.com.ar
-#
 # Use this script only on the configured and supported device.
 # PLEASE do not change, edit or modify any part of this script.
 # PLEASE do not use on devices other than technical support.
 # PLEASE do not remove this notice or your copyright.
-#
 # If you are a developer or consultant and want to incorporate
 # this script into your own products. PLEASE contact us to receive
 # permits under terms and conditions.
-#
-# ============================================================
 
 /ip firewall address-list
 add list=HN-BLACKLIST-MIRAI-TRACKER comment=MIRAI-TRACKER address=111.246.143.212

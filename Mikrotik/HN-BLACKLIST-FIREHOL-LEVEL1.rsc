@@ -4,25 +4,19 @@
 # Maintainer      : FireHOL
 # Maintainer URL  : https://firehol.org/
 # Category        : attacks
-#
-# Last Update     : 2026-08-26 01:36:28
+# Last Update     : 2026-12-15 19:00:39
 # Blacklist       : FIREHOL-LEVEL1
-#
 # ABOUT CONTACT:
 # HybridNetworks Ltd.
 # info@hybridnetworks.com.ar
 # https://hybridnetworks.com.ar
-#
 # Use this script only on the configured and supported device.
 # PLEASE do not change, edit or modify any part of this script.
 # PLEASE do not use on devices other than technical support.
 # PLEASE do not remove this notice or your copyright.
-#
 # If you are a developer or consultant and want to incorporate
 # this script into your own products. PLEASE contact us to receive
 # permits under terms and conditions.
-#
-# ============================================================
 
 /ip firewall address-list
 add list=HN-BLACKLIST-FIREHOL-LEVEL1 comment=FIREHOL-LEVEL1 address=1.10.16.0/20

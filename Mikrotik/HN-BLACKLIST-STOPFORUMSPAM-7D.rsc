@@ -4,7 +4,7 @@
 # Maintainer      : StopForumSpam.com
 # Maintainer URL  : http://www.stopforumspam.com/
 # Category        : abuse
-# Last Update     : 2026-12-17 05:16:52
+# Last Update     : 2026-12-18 04:43:42
 # Blacklist       : STOP-FORUM-SPAM-7D
 # ABOUT CONTACT:
 # HybridNetworks Ltd.

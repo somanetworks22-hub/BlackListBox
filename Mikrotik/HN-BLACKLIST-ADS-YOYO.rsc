@@ -4,7 +4,7 @@
 # Maintainer      : Yoyo Internet Services
 # Maintainer URL  : https://yoyo.org/
 # Category        : adservers
-# Last Update     : 2026-12-17 05:14:25
+# Last Update     : 2026-12-18 04:41:20
 # Blacklist       : PGL-YOYO-ADS
 # ABOUT CONTACT:
 # HybridNetworks Ltd.

@@ -4,7 +4,7 @@
 # Maintainer      : BadIPs
 # Maintainer URL  : https://badips.com
 # Category        : malware
-# Last Update     : 2026-12-26 05:14:07
+# Last Update     : 2026-12-27 04:59:31
 # Blacklist       : BADIPS
 # ABOUT CONTACT:
 # HybridNetworks Ltd.

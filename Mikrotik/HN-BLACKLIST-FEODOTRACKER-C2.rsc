@@ -4,7 +4,7 @@
 # Maintainer      : Feodo Tracker by Abuse.ch
 # Maintainer URL  : https://feodotracker.abuse.ch/
 # Category        : malware, botnet
-# Last Update     : 2026-12-29 06:33:06
+# Last Update     : 2026-12-30 05:39:14
 # Blacklist       : FEODOTRACKER-C2
 # ABOUT CONTACT:
 # HybridNetworks Ltd.

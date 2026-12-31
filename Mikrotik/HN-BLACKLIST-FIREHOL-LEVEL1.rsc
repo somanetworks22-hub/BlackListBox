@@ -4,7 +4,7 @@
 # Maintainer      : FireHOL
 # Maintainer URL  : https://firehol.org/
 # Category        : attacks
-# Last Update     : 2026-12-30 05:39:18
+# Last Update     : 2026-12-31 05:40:54
 # Blacklist       : FIREHOL-LEVEL1
 # ABOUT CONTACT:
 # HybridNetworks Ltd.

@@ -4,7 +4,7 @@
 # Maintainer      : The Spamhaus Project
 # Maintainer URL  : https://spamhaus.org/
 # Category        : reputation, spam
-# Last Update     : 2027-01-01 05:59:19
+# Last Update     : 2027-01-02 05:29:41
 # Blacklist       : SPAMHAUS-DROP
 # ABOUT CONTACT:
 # HybridNetworks Ltd.
